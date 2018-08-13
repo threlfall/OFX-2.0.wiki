@@ -22,6 +22,10 @@ An FI can set up any web server to implement support for OFX.  Depending on thei
 
 
 
+## Locating
+Things like GNUCash Wiki's are useful to see people talking about OFX services and where they are located. 
+e.g: 
+https://wiki.gnucash.org/wiki/OFX_Direct_Connect_Bank_Settings
 
 
 
