@@ -1,0 +1,28 @@
+Welcome to the OFX-2.0 wiki!
+
+# Introduction
+
+The Open Financial Exchange Protocol is used to assist FI's in connecting to customers in real time using Web Services, it is widely adopted - used by over 3,000 FI's. 
+
+Data is exchanged between FI's and customers with or without an intermediary. Data is formed in 2.0 + in XML and sent over normal TCP/IP & HTTP methods. 
+Since many communications between FI's and customers happen with a intermediary (such as Mint, Quicken, or partner organisations) many OFX services on FI perimeters are protected by MASSL.
+
+
+## Security Architecture Overview
+
+An FI can set up any web server to implement support for OFX.  Depending on their support, this can involve direct, CGI requests and responses from a client (such as from Mint or Quicket cloud version), or from a middle ware organisation. 
+
+### Sample
+
+1. Client Establishes a communication channel via HTTP.
+2. FI responses with any off-the-shelf web server to implement for OFX. 
+3. Client Submits POST requests to the  designated URL.  
+  a)the POST request identifies the data as being '`application/x-ofx`' This is also the return type. The rest of the transaction is typical HTTP 1.0 spec. Body is XML formatted. 
+ b) ** The POST request can be 'batched' - meaning that it contains multiple requests in a single request. I.E Authentication and a service request can take place in one. **
+
+
+
+
+
+
+
