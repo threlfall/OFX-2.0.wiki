@@ -1,4 +1,4 @@
-The purpose of this scenario is to walk through a sample attack, so you can understand the vectors and opportunities alongside intended usage. 
+The purpose of this scenario is to walk through  intended usage, so one can better understand where to attack. 
 
 ## _It's Tax Time. _ (Cloud)
 
