@@ -17,6 +17,9 @@ These include, but are not limited to:
 You'll get preciesly nowhere without setting this as a bare minimum in your requests:
 
 `<?xml version="1.0"?><?OFX OFXHEADER="200" VERSION="202" SECURITY="NONE" OLDFILEUID="NONE" NEWFILEUID="NONE"?> `
+Note that:
+-This changes with the OFX version
+-Schema are listed in the response when enumerating the OFX endpoint, and in the documentation.
  
 ##  XXE
 
