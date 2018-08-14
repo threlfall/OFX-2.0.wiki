@@ -7,6 +7,15 @@ The Open Financial Exchange Protocol is used to assist FI's in connecting to cus
 Data is exchanged between FI's and customers with or without an intermediary. Data is formed in 2.0 + in XML and sent over normal TCP/IP & HTTP methods. 
 Since many communications between FI's and customers happen with a intermediary (such as Mint, Quicken, or partner organisations) many OFX services on FI perimeters are protected by MASSL.
 
+## Risks
+
+Like any web protocol, typical OWASP vulnerabilities apply.
+In terms of data theft, this is dependent on if the OFX endpoint is configured to share  tax data, account data or something else. (Both, even!)
+
+ * Great for account validators. OFX services typically don't have fancy systems in place to prevent one loading in thousands of credentials one after the other. 
+ * Great for a  foot hold, OFX endpoints are very busy, and generally not closely watched.  
+
+
 
 ## Security Architecture Overview
 
