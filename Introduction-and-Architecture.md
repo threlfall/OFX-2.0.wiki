@@ -1,5 +1,5 @@
 Welcome to the OFX-2.0 wiki!
-
+This is designed to help pen testers get off the ground with pentesting OFX. 
 # Introduction
 
 The Open Financial Exchange Protocol is used to assist FI's in connecting to customers in real time using Web Services, it is widely adopted - used by over 3,000 FI's. 
