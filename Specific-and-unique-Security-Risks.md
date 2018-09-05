@@ -1,5 +1,6 @@
 
- 
+ This page covers risks that are relatively unique to the standard, where it deviates from typical appsec vulnerabilities. XXE is still mentioned to reinforce the message that it has much in common with regular XML even though people insist its rather different.
+
 ##  XXE
 
 The following request was used to prompt the vulnerable server into loading the malicious DTD file: 
