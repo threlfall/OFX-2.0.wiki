@@ -10,13 +10,6 @@ Data is exchanged between FIs and customers with or without an intermediary. Dat
 Since many communications between FIs and customers happen with a intermediary (such as Mint, Quicken, or partner organisations) many OFX services on FI perimeters are protected by MASSL.
 
 
-## Risks
-
-Like any web protocol, typical OWASP vulnerabilities apply.
-In terms of data theft or unique risks, this is dependent on if the OFX endpoint is configured to share  tax data, account data or something else. (Both, even!)
-
- * Great for account validators. OFX services typically don't have fancy systems in place to prevent one loading in thousands of credentials one after the other. 
- * Great for a  foot hold, OFX endpoints are very busy, and generally not closely watched.  
 
 
 
@@ -41,4 +34,30 @@ https://wiki.gnucash.org/wiki/OFX_Direct_Connect_Bank_Settings
 Don't forget to enumerate lower environments, e.g ofx-dev.bank.com, ofx-uat.bank.com 
 
 
+## Risks
+
+Like any web protocol, typical OWASP vulnerabilities apply.
+In terms of data theft or unique risks, this is dependent on if the OFX endpoint is configured to share  tax data, account data or something else. (Both, even!)
+
+ * Great for account validators. OFX services typically don't have fancy systems in place to prevent one loading in thousands of credentials one after the other. 
+ * Great for a  foot hold, OFX endpoints are very busy, and generally not closely watched.  
+Naturally, a range of security issues can present themselves.
+
+## Risk Context - getting started with your pentest
+
+The majority of security responsibilities outlined by the OFX protocol standard fall on the shoulders of the FI.
+
+These include, but are not limited to:
+
+User operations, like who is authorised to transfer money, and how much, and from what account.
+User operations like allowed limits on withdrawals or number of withdrawals.
+Context-Sensitive requirements around unusual history.
+Typical application security concerns around data validation, typical XML security risks need to be looked for in particular.
+Proper certificates rooted in an acceptable CA at the channel level.
+Replay attacks
+The protocol contains a number of platform specific risks, including addressing the risk of replay attacks, and proper password transmission. This is guaranteed by setting 'OFXSEC' to 'TYPE 1' - detailed below. (v 2.2 Specification - P.97) :
+Header Required
+You'll get preciesly nowhere without setting this as a bare minimum in your requests:
+
+<?xml version="1.0"?><?OFX OFXHEADER="200" VERSION="202" SECURITY="NONE" OLDFILEUID="NONE" NEWFILEUID="NONE"?> Note that: -This changes with the OFX version -Schema are listed in the response when enumerating the OFX endpoint, and in the documentation.
 
