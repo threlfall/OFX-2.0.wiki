@@ -13,9 +13,7 @@ The server then downloaded and processed the malicious DTD file:
 The file content"
 ![](https://i.imgur.com/8BWPXuG.png)
 
-After the XML parser processed the malicious file it sent the content of /etc/passwd to the attacker controlled FTP server:
-
-![](https://i.imgur.com/UW385k6.png)
+After the XML parser processed the malicious file it sent the content of /etc/passwd to the attacker controlled FTP server.
 
 
 ## Replay Attack and Bruteforce
